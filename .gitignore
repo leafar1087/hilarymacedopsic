@@ -1,0 +1,36 @@
+node_modules/
+
+# Builds de Next.js
+.next/
+out/
+dist/
+.turbo/
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Logs y caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+.cache/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Cobertura/tests
+coverage/
+
+# Export estático opcional (si no se versiona)
+# export/
